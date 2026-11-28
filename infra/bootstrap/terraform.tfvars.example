@@ -1,0 +1,7 @@
+# Copy this file to terraform.tfvars and fill in your email.
+# terraform.tfvars is git-ignored, so your email is not published to GitHub.
+
+project             = "healthcare-platform"
+region              = "eu-west-1"
+monthly_budget_usd  = 25
+budget_alert_emails = ["joshuajaiyeola.segun@gmail.com"]
