@@ -23,7 +23,7 @@ provider "aws" {
       ManagedBy   = "terraform"
       Stack       = "bootstrap"
       Environment = "shared"
-      
+
     }
   }
 }
