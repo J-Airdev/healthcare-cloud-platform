@@ -1,0 +1,7 @@
+# Backend settings for the dev environment.
+# The bucket name is passed separately from $TF_STATE_BUCKET so the AWS
+# account ID never appears in this public repository.
+key          = "envs/dev/terraform.tfstate"
+region       = "eu-west-1"
+encrypt      = true
+use_lockfile = true
