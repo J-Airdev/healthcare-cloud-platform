@@ -8,7 +8,16 @@ deployed through **GitHub Actions**.
 
 ## Architecture
 
-_Diagram coming in Phase 1._
+See the full design in [`docs/architecture`](docs/architecture):
+
+1. [Requirements, constraints and assumptions](docs/architecture/01-requirements-and-assumptions.md)
+2. [Target architecture](docs/architecture/02-target-architecture.md)
+3. [Network architecture](docs/architecture/03-network-architecture.md)
+4. [Data flows](docs/architecture/04-data-flows.md)
+5. [Security and trust boundaries](docs/architecture/05-security-and-trust-boundaries.md)
+
+Key decisions: [ADR-001 Compute platform](docs/decisions/ADR-001-compute-platform.md) ·
+[ADR-002 Lambda VPC connectivity](docs/decisions/ADR-002-lambda-vpc-connectivity.md)
 
 | Layer | Service |
 |---|---|
@@ -41,7 +50,7 @@ docs/
 ## Progress
 
 - [x] Phase 0: Account security, budget guardrail, Terraform remote state
-- [ ] Phase 1: Architecture, network and data-flow design
+- [x] Phase 1: Architecture, network and data-flow design
 - [ ] Phase 2: Network and core Terraform
 - [ ] Phase 3: RDS, S3 and CloudFront
 - [ ] Phase 4: Containerised API on ECS Fargate
