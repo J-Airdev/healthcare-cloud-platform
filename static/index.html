@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Healthcare Cloud Platform</title>
+  <style>
+    body { font-family: system-ui, sans-serif; max-width: 40rem; margin: 4rem auto; padding: 0 1rem; color: #1f2933; }
+    h1 { color: #0b3d91; }
+    code { background: #f0f4f8; padding: 0.1rem 0.3rem; border-radius: 3px; }
+    .ok { color: #1a7f37; font-weight: 600; }
+  </style>
+</head>
+<body>
+  <h1>Healthcare Cloud Platform</h1>
+  <p class="ok">CloudFront → private S3 (Origin Access Control) is working.</p>
+  <p>This page is stored in a private S3 bucket that blocks all public access.
+     CloudFront fetches it with signed requests that only this distribution can make.</p>
+  <p>The API (FastAPI on ECS Fargate) will be served from <code>/api</code> after Phase 4.</p>
+  <p><small>All patient data on this platform is synthetic.</small></p>
+</body>
+</html>
